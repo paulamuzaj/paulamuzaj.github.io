@@ -1,3 +1,5 @@
+import CopyEmail from "./CopyEmail.jsx";
+import Icon from "./Icon.jsx";
 import { profile } from "../data.js";
 
 export default function Contact() {
@@ -5,10 +7,10 @@ export default function Contact() {
     <section className="block" id="contact">
       <h2 className="h">Contact</h2>
       <div className="links">
-        <a className="link" href={`mailto:${profile.email}`}>{profile.email}</a>
-        <a className="link" href={profile.github} target="_blank" rel="noopener">GitHub</a>
-        <a className="link" href="https://wmsdev.pl" target="_blank" rel="noopener">WMS_DEV</a>
-        <a className="link" href="https://www.linkedin.com/in/paulina-muzaj-378954223" target="_blank" rel="noopener">LinkedIn</a>
+        <CopyEmail email={profile.email} />
+        <a className="link" href={profile.github} target="_blank" rel="noopener"><Icon name="github" />GitHub</a>
+        <a className="link" href="https://wmsdev.pl" target="_blank" rel="noopener"><Icon name="wmsdev" />WMS_DEV</a>
+        <a className="link" href="https://www.linkedin.com/in/paulina-muzaj-378954223" target="_blank" rel="noopener"><Icon name="linkedin" />LinkedIn</a>
       </div>
     </section>
   );

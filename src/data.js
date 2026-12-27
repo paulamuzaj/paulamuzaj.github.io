@@ -6,17 +6,14 @@ export const profile = {
   email: "paula.muzaj@gmail.com",
   github: "https://github.com/paulamuzaj",
   lede: {
-    before: "Engineering student working where ",
-    mark: "creativity and technology meet",
+    before: "Engineering student at ",
+    school: { name: "WUST", href: "https://pwr.edu.pl/en/" },
     after:
-      ". I put the most emphasis on the intersection of code, design and music. Recently, I have been delving into quantum information, both through research and specialised courses. I love turning abstract ideas into something you can see, hear or use.",
+      " working where creativity and technology meet. I put the most emphasis on the intersection of code, design and music. Recently, I have been delving into quantum information, both through research and specialised courses. I love turning abstract ideas into something you can see, hear or use.",
   },
   facts: [
-    ["Based", "Wrocław, PL"],
-    ["Study", "WUST — Eng. (inż.)"],
     ["Dev", "WMS_DEV board", "https://wmsdev.pl"],
     ["Research", "KN Qubit", "https://qubit.pwr.edu.pl/?lang=pl"],
-    ["Papers", "2 (2026)"],
   ],
 };
 

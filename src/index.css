@@ -25,7 +25,14 @@ ul { list-style: none; }
 .h { font: 700 var(--t-meta)/1.5 var(--sans); text-transform: uppercase; margin-bottom: 12px; }
 .link { font: 500 var(--t-body)/1.5 var(--sans); text-transform: uppercase; }
 .link:hover { text-decoration: underline; text-underline-offset: 3px; }
+.links .link { display: inline-flex; align-items: center; gap: 5px; }
+.icon { width: 1.1em; height: 1.1em; flex: none; }
+.text-link { text-decoration: underline; text-underline-offset: 2px; }
+.copy { position: relative; background: none; border: 0; color: inherit; cursor: pointer; }
+.copy-hidden { visibility: hidden; }
+.copy-status { position: absolute; left: 0; }
 .links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+#contact .links { column-gap: 11px; }
 
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 100vh; }
 .left-wrap { position: sticky; top: 0; height: 100vh; }
@@ -36,7 +43,7 @@ ul { list-style: none; }
 .left-inner { max-width: calc(30vw - var(--pad)); }
 /* frames: black panels with a white edge so text stays readable over the background lines */
 #projects > .h, .more { align-self: flex-start; width: fit-content; background: var(--bg); outline: 1px solid var(--fg); outline-offset: -1px; padding: 4px 8px; }
-#projects > .h { margin-bottom: var(--pad); }
+#projects > .h { margin-bottom: var(--pad); font-size: var(--t-body); }
 .more { margin-top: 24px; }
 .right { padding: var(--pad) 36px var(--pad) var(--pad); }
 
@@ -65,7 +72,6 @@ h1 { font: 700 var(--t-heading)/1.5 var(--sans); text-transform: uppercase; }
 
 .pubs { display: flex; flex-direction: column; gap: 12px; }
 .pubs .t { font-weight: 500; }
-.pubs b { font-weight: 400; text-decoration: underline; text-underline-offset: 2px; }
 
 .stack { display: grid; grid-template-columns: max-content 1fr; gap: 4px 20px; }
 .stack > div { display: contents; }
@@ -132,13 +138,10 @@ h1 { font: 700 var(--t-heading)/1.5 var(--sans); text-transform: uppercase; }
 
 .card.invert { background: var(--bg); color: var(--fg); outline: 1px solid var(--fg); outline-offset: -1px; }
 
-/* left column: text turns butter yellow under the mouse (a whole row / paper at a time);
-   section names (h2) and row names (dt) stay white */
 .left-inner { cursor: default; } /* keep the arrow over text; links still show the hand */
-.left :is(h1, p, dd, a, footer) { transition: color .15s; }
+.left :is(a, button) { transition: color .15s; }
 @media (hover: hover) {
-  .left :is(h1, header > p, .pubs > li, a, footer):hover,
-  .left :is(.facts, .stack) > div:hover dd { color: var(--butter); }
+  .left :is(a, button):hover { color: var(--butter); }
 }
 
 /* ---------- MOBILE ---------- */

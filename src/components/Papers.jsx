@@ -1,7 +1,4 @@
-import { Fragment } from "react";
 import { papers } from "../data.js";
-
-const ME = "P. Muzaj";
 
 export default function Papers() {
   return (
@@ -18,12 +15,7 @@ export default function Papers() {
               )}
             </p>
             <p className="meta">
-              {p.authors.map((a, i) => (
-                <Fragment key={a}>
-                  {i > 0 && ", "}
-                  {a === ME ? <b>{a}</b> : a}
-                </Fragment>
-              ))}
+              {p.authors.join(", ")}
               {" — "}{p.href ? <a href={p.href} target="_blank" rel="noopener">{p.venue}</a> : p.venue}{p.rest}, {p.year}
             </p>
           </li>
