@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 82 1006 198" role="img" aria-label="PINN and QAPINN architectures. Only the first hidden layer differs: 20 tanh neurons in PINN, a 4-qubit circuit in QAPINN." font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#ffffff"/></marker></defs>
+<text x="14" y="131" font-size="20" font-weight="700" fill="#ffffff">PINN</text>
+<text x="154.0" y="131.0" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">(x, t)</text>
+<text x="360.0" y="120.0" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">Hidden layer</text>
+<text x="360.0" y="142.0" text-anchor="middle" font-size="15" font-weight="400" fill="#ffffff">20 neurons, tanh</text>
+<text x="605.0" y="120.0" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">Hidden layer</text>
+<text x="605.0" y="142.0" text-anchor="middle" font-size="15" font-weight="400" fill="#ffffff">20 neurons, tanh</text>
+<text x="787.0" y="120.0" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">Hidden layer</text>
+<text x="787.0" y="142.0" text-anchor="middle" font-size="15" font-weight="400" fill="#ffffff">20 neurons, tanh</text>
+<text x="940.0" y="131.0" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">u(x, t)</text>
+<line x1="190" y1="125" x2="238" y2="125" stroke="#ffffff" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="480" y1="125" x2="528" y2="125" stroke="#ffffff" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="680" y1="125" x2="710" y2="125" stroke="#ffffff" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="862" y1="125" x2="892" y2="125" stroke="#ffffff" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="14" y="221" font-size="20" font-weight="700" fill="#ffffff">QAPINN</text>
+<text x="154.0" y="221" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">(x, t)</text>
+<text x="360.0" y="188" text-anchor="middle" font-size="17" font-weight="600" fill="#e0cf9a">VQC, 4 qubits</text>
+<text x="360.0" y="210" text-anchor="middle" font-size="15" font-weight="400" fill="#e0cf9a">angle encoding of x and t</text>
+<text x="360.0" y="232" text-anchor="middle" font-size="15" font-weight="400" fill="#e0cf9a">trainable rotations + CNOT</text>
+<text x="360.0" y="254" text-anchor="middle" font-size="15" font-weight="400" fill="#e0cf9a">⟨Z⟩ readout</text>
+<text x="605.0" y="210" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">Hidden layer</text>
+<text x="605.0" y="232" text-anchor="middle" font-size="15" font-weight="400" fill="#ffffff">20 neurons, tanh</text>
+<text x="787.0" y="210" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">Hidden layer</text>
+<text x="787.0" y="232" text-anchor="middle" font-size="15" font-weight="400" fill="#ffffff">20 neurons, tanh</text>
+<text x="940.0" y="221" text-anchor="middle" font-size="17" font-weight="600" fill="#ffffff">u(x, t)</text>
+<line x1="190" y1="215" x2="238" y2="215" stroke="#ffffff" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="480" y1="215" x2="528" y2="215" stroke="#ffffff" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="680" y1="215" x2="710" y2="215" stroke="#ffffff" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="862" y1="215" x2="892" y2="215" stroke="#ffffff" stroke-width="1.8" marker-end="url(#a)"/>
+</svg>
