@@ -118,7 +118,7 @@ export const projects = [
   tags: ["PyTorch", "PennyLane", "SciPy"],
   links: [{ label: "GitHub", href: "https://github.com/paulamuzaj/Physics-InformedNeuralNetworks" }],
   },
-  {
+  /*{
     title: "Flooow",
     figureStyle: "butter",
     cover: true, // black strip with the number, then the screenshot edge to edge down to the title
@@ -132,7 +132,7 @@ export const projects = [
     ],
     tags: ["FastAPI", "librosa", "SciPy", "Keras", "React + Vite"],
     links: [{ label: "GitHub", href: "https://github.com/paulamuzaj/Flooow" }],
-  },
+  },*/
   {
     title: "AkadeO",
     kind: "Product · Team lead",
