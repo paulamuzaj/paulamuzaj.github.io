@@ -2,7 +2,6 @@
 
 export const profile = {
   name: "Paulina Muzaj",
-  tagline: "software · quantum · ML",
   email: "paula.muzaj@gmail.com",
   github: "https://github.com/paulamuzaj",
   lede: {
